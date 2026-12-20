@@ -26,8 +26,8 @@ g.addEventListener("keydown",function(e){var f=e.target.closest("figure");if(f&&
 var gal=document.getElementById("gal");
 if(gal){
 var orig=Array.prototype.slice.call(gal.children),cur="All",W0=0,pos=0,hold=false,vis=true,holdT,NC=6,
-calm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches,tabs=document.getElementById("tabs"),stop=false,pb=document.getElementById("cpause");
-if(pb){if(calm)pb.hidden=true;pb.addEventListener("click",function(){stop=!stop;pos=gal.scrollLeft;pb.textContent=stop?"Play":"Pause";pb.setAttribute("aria-pressed",stop)})}
+calm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches,tabs=document.getElementById("tabs"),stop=true,pb=document.getElementById("cpause");
+if(pb){pb.hidden=true;pb.addEventListener("click",function(){stop=!stop;pos=gal.scrollLeft;pb.textContent=stop?"Play":"Pause";pb.setAttribute("aria-pressed",stop)})}
 function pf(){var L=orig.filter(function(f){return cur=="All"||f.getAttribute("data-t")==cur}),cl=L.length>=10&&!calm,fr=document.createDocumentFragment();
 L.forEach(function(f){fr.appendChild(f)});
 if(cl)L.slice(0,NC).forEach(function(f){var c=f.cloneNode(true);c.setAttribute("aria-hidden","true");c.setAttribute("tabindex","-1");c.querySelector("img").removeAttribute("loading");fr.appendChild(c)});
@@ -48,5 +48,5 @@ pf();requestAnimationFrame(tick);}
 
 /* quote form -> WhatsApp */
 var qf=document.getElementById("qf");
-if(qf)qf.addEventListener("submit",function(e){e.preventDefault();var f=e.target;var t="Hi RAJ NON WOVEN, I want a quote.\nName: "+f.n.value+"\nShop: "+f.c.value+"\nBag type: "+f.t.value+"\nPlain or printed: "+f.p.value+"\nSize: "+f.s.value+"\nGSM: "+f.g.value+"\nQuantity: "+f.q.value+"\nMessage: "+f.m.value;window.open(wl(t),"_blank")});
+if(qf)qf.addEventListener("submit",function(e){e.preventDefault();var f=e.target;var t="Hi RAJ NON WOVEN, I want a quote.\nName: "+f.n.value+"\nBag type: "+f.t.value+"\nQuantity: "+f.q.value+"\nDelivery city: "+f.ct.value;window.open(wl(t),"_blank")});
 })();
