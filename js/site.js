@@ -48,5 +48,5 @@ pf();requestAnimationFrame(tick);}
 
 /* quote form -> WhatsApp */
 var qf=document.getElementById("qf");
-if(qf)qf.addEventListener("submit",function(e){e.preventDefault();var f=e.target;var t="Hi RAJ NON WOVEN, I want a quote.\nName: "+f.n.value+"\nBag type: "+f.t.value+"\nQuantity: "+f.q.value+"\nDelivery city: "+f.ct.value;window.open(wl(t),"_blank")});
+if(qf)qf.addEventListener("submit",function(e){e.preventDefault();var f=e.target;var t="Hi RAJ NON WOVEN (from website). I want a quote.\nName: "+f.n.value+"\nBag type: "+f.t.value+"\nQuantity: "+f.q.value+"\nDelivery city: "+f.ct.value;window.open(wl(t),"_blank")});
 })();
