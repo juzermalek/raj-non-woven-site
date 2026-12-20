@@ -22,6 +22,6 @@
 - GSTIN: 24ABAFR4883K1ZV
 - Capacity: 30,000 to 40,000 bags a day (about 7.5 to 10 lakh plain D-cut bags a month, 25 working days)
 - GSM range: 60 to 150 GSM
-- Price: from ₹3 per bag, depending on type, size, GSM, printing and quantity
+- Price: D-cut bags from ₹3 per bag; other bags are priced separately by type, size, GSM, printing and quantity
 - Minimum order: D-cut bags 1,000 per size; other bags 1,000 per size, per colour
 - Plain bags dispatch in 2 to 3 days as per stock. Printed bags take 7 to 30 days depending on the bag type.
