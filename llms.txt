@@ -6,7 +6,7 @@
 - [D-cut bags](https://juzermalek.github.io/raj-non-woven-site/d-cut-bags.html): 60 GSM
 - [Loop handle bags](https://juzermalek.github.io/raj-non-woven-site/loop-handle-bags.html): 60 / 65 / 80 GSM
 - [Box bags](https://juzermalek.github.io/raj-non-woven-site/box-bags.html): 60 / 80 GSM
-- [W-cut / U-cut bags](https://juzermalek.github.io/raj-non-woven-site/w-cut-bags.html): 40 and 60 GSM
+- [W-cut / U-cut bags](https://juzermalek.github.io/raj-non-woven-site/w-cut-bags.html): 60 GSM
 - [Stitched bags](https://juzermalek.github.io/raj-non-woven-site/stitched-bags.html): 60 to 150 GSM
 - [Poxo bags](https://juzermalek.github.io/raj-non-woven-site/poxo-bags.html): Glossy colour bags, 2 sizes
 - [Nonwoven sweet box bags](https://juzermalek.github.io/raj-non-woven-site/sweet-box-bags.html): 60 / 70 / 80 GSM
@@ -20,6 +20,8 @@
 - Address: 580, Mega GIDC, Kharedi, Nani Ranapur Road, Dahod 389151
 - Hours: Sunday to Saturday, 9 am to 1 pm and 4 pm to 6 pm
 - GSTIN: 24ABAFR4883K1ZV
-- Capacity: 30,000 to 40,000 bags a day (about 9 to 12 lakh plain D-cut bags a month)
+- Capacity: 30,000 to 40,000 bags a day (about 7.5 to 10 lakh plain D-cut bags a month, 25 working days)
+- GSM range: 60 to 150 GSM
+- Price: from ₹3 per bag, depending on type, size, GSM, printing and quantity
 - Minimum order: D-cut bags 1,000 per size; other bags 1,000 per size, per colour
 - Plain bags dispatch in 2 to 3 days as per stock. Printed bags take 7 to 30 days depending on the bag type.
