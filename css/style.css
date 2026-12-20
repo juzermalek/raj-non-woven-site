@@ -193,3 +193,9 @@ img{height:auto}
 h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
 a,button,summary,label{touch-action:manipulation;-webkit-tap-highlight-color:rgba(156,195,44,.25)}
 .mb span{transition:transform .2s,opacity .2s}
+
+/* how ordering works 2026-12-20 */
+.how{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));counter-reset:h}
+.how li{counter-increment:h;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px 14px 56px;position:relative}
+.how li::before{content:counter(h);position:absolute;left:14px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--lime);color:#0a0a0a;display:grid;place-items:center;font-weight:800}
+.how b{display:block}.how span{color:var(--mute);font-size:15px}
