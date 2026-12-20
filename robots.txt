@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://juzermalek.github.io/raj-non-woven-site/sitemap.xml
+Sitemap: https://rajnonwoven.com/sitemap.xml
