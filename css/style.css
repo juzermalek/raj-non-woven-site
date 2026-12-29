@@ -180,7 +180,11 @@ img{height:auto}
  .col{height:auto}.col .f2,.col .f3,.col .stk{display:none}
  .col .f1{position:relative;width:100%;height:auto;aspect-ratio:8/7;transform:none}
  .chips{margin-top:18px}.mq{font-size:16px;padding:9px 0}
+ /* phone: bag photo right after the buttons, chips below it (29 Dec) */
+ .hero .w{gap:0}.hero .w>div:first-child{display:contents}
+ .hero .col{order:2;margin-top:20px}.hero .chips{order:3}
 }
+.stk{animation:none}
 @media(max-width:900px){.c2{grid-column:span 3}.cards{gap:12px}}
 @media(max-width:600px){
  .card{border-radius:18px}.card .tx{padding:12px 12px 14px;gap:5px}.card h3{font-size:18px}
